@@ -8,3 +8,4 @@ if [ -d /var/www/html ]; then
 else
     echo " Nginx не найден"
 fi
+# v1.1 - added timestamp
