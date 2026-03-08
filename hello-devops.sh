@@ -1,0 +1,10 @@
+#!/bin/bash
+echo " Привет, $(whoami)!"
+echo " Сегодня: $(date '+%Y-%m-%d %H:%M')"
+echo " Хост: $(hostname)"
+
+if [ -d /var/www/html ]; then
+    echo " Nginx установлен"
+else
+    echo " Nginx не найден"
+fi
