@@ -9,3 +9,4 @@ else
     echo " Nginx не найден"
 fi
 # v1.1 - added timestamp
+# v1.1 - updated
